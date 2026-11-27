@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b6bcb">
+  <title>WealthX | Investing Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">W</span> Wealth<span class="brand-x">X</span></a>
+    <div class="top-right"><span class="practice-pill">● PRACTICE ONLY</span><span class="avatar">W</span></div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="side-label">WORKSPACE</div>
+      <a class="nav active" href="#overview">▦ <span>Overview</span></a>
+      <a class="nav" href="#markets">⌁ <span>Market watch</span></a>
+      <a class="nav" href="#portfolio">▤ <span>My portfolio</span></a>
+      <a class="nav" href="#learn">◎ <span>Learn</span></a>
+      <div class="sidebar-note"><strong>Learning mode</strong><p>All balances and prices are simulated. No real orders or money are involved.</p></div>
+    </aside>
+
+    <section class="content" id="overview">
+      <div class="page-heading">
+        <div><p class="eyebrow">YOUR FINANCIAL WORKSPACE</p><h1>Good evening 👋</h1><p class="muted">Explore the market and practise investing with virtual money.</p></div>
+        <span class="market-status"><i></i> Demo market</span>
+      </div>
+
+      <div class="notice">ⓘ <span><strong>Practice account:</strong> WealthX is an educational simulator. Prices are fictional examples and transactions do not reach a stock exchange.</span></div>
+
+      <section class="summary-grid">
+        <article class="card balance-card">
+          <p class="card-label">VIRTUAL ACCOUNT BALANCE</p>
+          <div class="big-number" id="cashBalance">₹1,00,000.00</div>
+          <p class="subtle">Available practice cash</p>
+          <div class="balance-bottom"><span>Starting balance</span><strong>₹1,00,000</strong></div>
+        </article>
+        <article class="card stat-card"><p class="card-label">PORTFOLIO VALUE</p><div class="stat-number" id="portfolioValue">₹0.00</div><p class="subtle">Current demo holdings</p></article>
+        <article class="card stat-card"><p class="card-label">TOTAL P&amp;L</p><div class="stat-number positive" id="totalPnl">₹0.00</div><p class="subtle">Unrealised practice result</p></article>
+      </section>
+
+      <div class="main-grid">
+        <section class="card market-card" id="markets">
+          <div class="section-heading"><div><h2>Market watch</h2><p class="muted">Fictional sample prices for practice</p></div><span class="tiny-tag">DEMO DATA</span></div>
+          <div class="table-wrap"><table><thead><tr><th>ASSET</th><th>PRICE</th><th>CHANGE</th><th></th></tr></thead><tbody id="stockRows"></tbody></table></div>
+        </section>
+        <section class="card trade-card">
+          <div class="section-heading"><div><h2>Practice order</h2><p class="muted">Buy using virtual cash</p></div></div>
+          <label for="assetSelect">Choose asset</label><select id="assetSelect"></select>
+          <div class="selected-price"><span>Demo price</span><strong id="selectedPrice">₹0.00</strong></div>
+          <label for="quantity">Quantity</label><input id="quantity" type="number" min="1" step="1" value="1">
+          <div class="order-total"><span>Estimated total</span><strong id="orderTotal">₹0.00</strong></div>
+          <button class="primary-btn" id="buyBtn">Buy in practice mode</button>
+          <p class="form-message" id="tradeMessage" aria-live="polite"></p>
+        </section>
+      </div>
+
+      <section class="card portfolio-card" id="portfolio">
+        <div class="section-heading"><div><h2>Your portfolio</h2><p class="muted">Assets you have practised buying</p></div><button class="text-btn" id="resetBtn">Reset practice account</button></div>
+        <div id="holdings"><div class="empty-state"><div class="empty-icon">▤</div><strong>No holdings yet</strong><p>Choose an asset above and place a practice order to get started.</p></div></div>
+      </section>
+
+      <section class="card learn-card" id="learn"><div class="section-heading"><div><h2>Learn as you go</h2><p class="muted">A few concepts to understand before investing</p></div></div><div class="learn-grid"><div><span>01</span><strong>Diversification</strong><p>Spreading investments can reduce dependence on one asset.</p></div><div><span>02</span><strong>Risk and return</strong><p>Potential returns come with uncertainty and possible losses.</p></div><div><span>03</span><strong>Long-term thinking</strong><p>Learn about goals, time horizons and consistency.</p></div></div></section>
+      <footer>WealthX · Educational practice simulator · No real-money trading</footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
