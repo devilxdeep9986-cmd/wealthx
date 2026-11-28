@@ -1,0 +1,10 @@
+{
+  "name": "WealthX \u2014 Learn Investing",
+  "short_name": "WealthX",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#155eef",
+  "description": "Virtual portfolio and paper trading education demo",
+  "icons": []
+}
